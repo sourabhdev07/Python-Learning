@@ -1,3 +1,6 @@
-import helper
+import sys
+import requests
 
-helper.say_hello()
+print("Python Version:", sys.version)
+
+print("Interpreter Path:", sys.executable)
