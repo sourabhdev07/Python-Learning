@@ -1,0 +1,5 @@
+Calculator tests
+================
+>>> from calc import add
+>>> add(1, 1)
+2
